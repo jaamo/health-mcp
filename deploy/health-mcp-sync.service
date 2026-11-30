@@ -1,0 +1,9 @@
+[Unit]
+Description=Sync Garmin Connect data into health-mcp SQLite
+Wants=network-online.target
+After=network-online.target
+
+[Service]
+Type=oneshot
+WorkingDirectory=/home/jaamo/Documents/health-mcp
+ExecStart=/home/jaamo/.nvm/versions/node/v26.10.0/bin/node /home/jaamo/Documents/health-mcp/dist/cli.js sync

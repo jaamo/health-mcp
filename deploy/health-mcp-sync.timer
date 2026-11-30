@@ -1,0 +1,11 @@
+[Unit]
+Description=Daily Garmin Connect sync for health-mcp
+
+[Timer]
+# 07:30 local time: last night's sleep/HRV is uploaded by then
+OnCalendar=*-*-* 07:30:00
+RandomizedDelaySec=15min
+Persistent=true
+
+[Install]
+WantedBy=timers.target
